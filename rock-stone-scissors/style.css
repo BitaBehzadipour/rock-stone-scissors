@@ -1,0 +1,56 @@
+body{
+    background-color:  #2196F3;
+    display: flex;
+    flex-direction: row;
+}
+.Choose{
+    background-color: rgba(255, 255, 255, 0.8);
+    width: 60vw;
+    height: 100vh;
+    justify-items: center;
+    font-weight: bolder;
+    font-size: large;
+    font-size: 30px;
+}
+.points{
+    background-color: rgba(255, 255, 255, 0.8);
+    margin-left: 10px;
+    width: 40vw;
+    height: 100vh;
+    justify-items: center;
+    font-weight: bolder;
+    font-size: large;
+    font-size: 30px;
+}
+.user{
+    justify-items: center;
+    font-weight: bolder;
+    font-size: large;
+    font-size: 30px;
+}
+.both{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 30vw;
+}
+.button{
+    background-color: rgb(14, 165, 115);
+    width: 60px;
+    height: 30px;
+    padding-top: 9px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+.divchooserefresh{
+    display: flex;
+    flex-direction: column;
+}
+.img-items{
+    cursor: pointer;
+}
+.hidden{
+ display: none;
+}
