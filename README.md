@@ -64,6 +64,10 @@ git clone https://github.com/YourUsername/rock-paper-scissors.git
 
 ![Winner](images/winner.png)
 
+### Looser Screen
+
+![Looser](images/lost.png)
+
 ## 👨‍💻 Author
 
 **Bita Behzadi**
